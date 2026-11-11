@@ -27,6 +27,9 @@
 
 ## Medium
 
+- [ ] **#13** Trim `CLAUDE.md` (12,869 bytes) `#improvement` `#site` `#initiative:workstation-refinement` *(2026-11-11)*
+  Every session loads the whole file. This commit is local and unpushed: pushing `main` deploys the site, so it rides the next deploy.
+
 - [ ] **#4** Member directory brainstorm and pass (`member-directory`) `#feature` `#member-portal` *(2026-10-14)*
   The member-requested feature ranked first. Brainstormed 2026-07-17: spec
   `docs/2026-07-17-member-directory-design.md`, plan `docs/plans/2026-07-17-member-directory.md`.
